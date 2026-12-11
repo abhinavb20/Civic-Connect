@@ -22,7 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+<<<<<<< HEAD
 
 
 # Dependencies
 node_modules/
+=======
+>>>>>>> 0d813fcd473bbb3f13d2e7a1ba371088265f5a45

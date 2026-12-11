@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import axios from "axios";
 
 /**
@@ -30,3 +31,8 @@ export const initials = (name = "") =>
     .join("") || "CC";
 
 export default BASE_URL;
+=======
+const BASE_URL = import.meta.env.VITE_API_URL;
+
+export default BASE_URL;
+>>>>>>> 0d813fcd473bbb3f13d2e7a1ba371088265f5a45
