@@ -129,83 +129,83 @@ MongoDB Database
 
 ### Landing Page
 
-<img src="https://raw.githubusercontent.com/abhinavb20/Civic-Connect/main/Screenshots/Picture1.png" width="900"/>
+<img src="Screenshots/Home.png" alt="Landing Page" width="900"/>
 
 ### Registration Page
 
-<img src="https://raw.githubusercontent.com/abhinavb20/Civic-Connect/main/Screenshots/Picture2.png" width="900"/>
+<img src="Screenshots/User-Registration.png" alt="Registration Page" width="900"/>
 
 ### Login Page
 
-<img src="https://raw.githubusercontent.com/abhinavb20/Civic-Connect/main/Screenshots/Picture3.png" width="900"/>
+<img src="Screenshots/Login.png" alt="Login Page" width="900"/>
 
-### User Dashboard
+### User Overview
 
-<img src="https://raw.githubusercontent.com/abhinavb20/Civic-Connect/main/Screenshots/Picture4.png" width="900"/>
+<img src="Screenshots/User-Overview.png" alt="User Overview" width="900"/>
 
-### Raise Complaint
+### File Report
 
-<img src="https://raw.githubusercontent.com/abhinavb20/Civic-Connect/main/Screenshots/Picture5.png" width="900"/>
+<img src="Screenshots/User-File-Report.png" alt="File Report" width="900"/>
 
-### View Complaints
+### Community Hub
 
-<img src="https://raw.githubusercontent.com/abhinavb20/Civic-Connect/main/Screenshots/Picture6.png" width="900"/>
+<img src="Screenshots/User-Community-Hub.png" alt="Community Hub" width="900"/>
 
 ### My Profile
 
-<img src="https://raw.githubusercontent.com/abhinavb20/Civic-Connect/main/Screenshots/Picture7.png" width="900"/>
+<img src="Screenshots/User-My-Profile.png" alt="My Profile" width="900"/>
 
 ### Edit Profile
 
-<img src="https://raw.githubusercontent.com/abhinavb20/Civic-Connect/main/Screenshots/Picture8.png" width="900"/>
+<img src="Screenshots/User-Edit-Profile.png" alt="Edit Profile" width="900"/>
 
-### Change Password
+### Security
 
-<img src="https://raw.githubusercontent.com/abhinavb20/Civic-Connect/main/Screenshots/Picture9.png" width="900"/>
+<img src="Screenshots/User-Security.png" alt="Security" width="900"/>
 
-### Authority Dashboard
+### Authority Overview
 
-<img src="https://raw.githubusercontent.com/abhinavb20/Civic-Connect/main/Screenshots/Picture10.png" width="900"/>
+<img src="Screenshots/Authority-Overview.png" alt="Authority Overview" width="900"/>
 
-### View Complaints
+### Authority Complaint Queue
 
-<img src="https://raw.githubusercontent.com/abhinavb20/Civic-Connect/main/Screenshots/Picture11.png" width="900"/>
+<img src="Screenshots/Authority-Complaint-Queue.png" alt="Authority Complaint Queue" width="900"/>
 
-### Admin Dashboard
+### Admin Command Center
 
-<img src="https://raw.githubusercontent.com/abhinavb20/Civic-Connect/main/Screenshots/Picture12.png" width="900"/>
+<img src="Screenshots/Admin-Command-Center.png" alt="Admin Command Center" width="900"/>
 
-### Manage District
+### Manage Districts
 
-<img src="https://raw.githubusercontent.com/abhinavb20/Civic-Connect/main/Screenshots/Picture13.png" width="900"/>
+<img src="Screenshots/Admin-Districts.png" alt="Manage Districts" width="900"/>
 
-### Manage Panchayath
+### Manage Panchayaths
 
-<img src="https://raw.githubusercontent.com/abhinavb20/Civic-Connect/main/Screenshots/Picture14.png" width="900"/>
+<img src="Screenshots/Admin-Panchayaths.png" alt="Manage Panchayaths" width="900"/>
 
-### Manage Ward
+### Manage Wards
 
-<img src="https://raw.githubusercontent.com/abhinavb20/Civic-Connect/main/Screenshots/Picture15.png" width="900"/>
+<img src="Screenshots/Admin-Wards.png" alt="Manage Wards" width="900"/>
 
-### Manage Department
+### Manage Departments
 
-<img src="https://raw.githubusercontent.com/abhinavb20/Civic-Connect/main/Screenshots/Picture16.png" width="900"/>
+<img src="Screenshots/Admin-Departments.png" alt="Manage Departments" width="900"/>
 
 ### Manage Authorities
 
-<img src="https://raw.githubusercontent.com/abhinavb20/Civic-Connect/main/Screenshots/Picture17.png" width="900"/>
+<img src="Screenshots/Admin-Authorities.png" alt="Manage Authorities" width="900"/>
 
 ### Manage Complaints
 
-<img src="https://raw.githubusercontent.com/abhinavb20/Civic-Connect/main/Screenshots/Picture18.png" width="900"/>
+<img src="Screenshots/Admin-Complaints.png" alt="Manage Complaints" width="900"/>
 
-### Manage Users
+### Manage Citizens
 
-<img src="https://raw.githubusercontent.com/abhinavb20/Civic-Connect/main/Screenshots/Picture19.png" width="900"/>
+<img src="Screenshots/Admin-Citizens.png" alt="Manage Citizens" width="900"/>
 
-### Report Page
+### Admin Reports
 
-<img src="https://raw.githubusercontent.com/abhinavb20/Civic-Connect/main/Screenshots/Picture20.png" width="900"/>
+<img src="Screenshots/Admin-Reports.png" alt="Admin Reports" width="900"/>
 
 ---
 
