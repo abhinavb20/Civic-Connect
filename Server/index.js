@@ -1,19 +1,12 @@
 // -------------------- Imports --------------------
-<<<<<<< HEAD
 const path = require("path");
 require("dotenv").config({ path: path.join(__dirname, ".env") });
-=======
->>>>>>> 0d813fcd473bbb3f13d2e7a1ba371088265f5a45
 const express = require("express");
 const dns = require("node:dns");
 dns.setServers(["8.8.8.8", "1.1.1.1"]);
 const mongoose = require("mongoose");
 const cors = require("cors");
 const multer = require("multer");
-<<<<<<< HEAD
-=======
-const path = require("path");
->>>>>>> 0d813fcd473bbb3f13d2e7a1ba371088265f5a45
 const fs = require("fs");
 
 // -------------------- App Setup --------------------
@@ -24,23 +17,14 @@ app.use(cors());
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use(express.static("public"));
-<<<<<<< HEAD
-=======
 
->>>>>>> 0d813fcd473bbb3f13d2e7a1ba371088265f5a45
 app.get("/", (req, res) => {
   res.send("Backend is running successfully");
 });
 
 // -------------------- Database Connection --------------------
 mongoose
-<<<<<<< HEAD
   .connect(process.env.MONGO_URI)
-=======
-  .connect(
-    "mongodb+srv://abhi:abhi@civicconnect.a947qly.mongodb.net/",
-  )
->>>>>>> 0d813fcd473bbb3f13d2e7a1ba371088265f5a45
   .then(() => console.log("✅ MongoDB connected successfully"))
   .catch((err) => {
     console.error("❌ MongoDB connection error:", err.message);
