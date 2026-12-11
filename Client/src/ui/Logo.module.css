@@ -1,0 +1,80 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  color: var(--text);
+}
+
+.mark {
+  flex-shrink: 0;
+  border-radius: 7px;
+}
+
+.markBg {
+  fill: var(--ink-900);
+}
+
+.arc {
+  stroke: #ffffff;
+}
+
+.signal {
+  fill: var(--brand-500);
+}
+
+.onDark {
+  color: #ffffff;
+}
+
+.onDark .markBg {
+  fill: #ffffff;
+}
+
+.onDark .arc {
+  stroke: var(--ink-900);
+}
+
+.onDark .signal {
+  fill: var(--brand-500);
+}
+
+.sm {
+  font-size: 14px;
+}
+
+.sm .mark {
+  width: 22px;
+  height: 22px;
+}
+
+.md {
+  font-size: 15.5px;
+}
+
+.md .mark {
+  width: 27px;
+  height: 27px;
+}
+
+.lg {
+  font-size: 19px;
+}
+
+.lg .mark {
+  width: 32px;
+  height: 32px;
+}
+
+.wordmark {
+  white-space: nowrap;
+  display: inline-flex;
+  gap: 3px;
+}
+
+.wordmarkAccent {
+  font-weight: 450;
+  opacity: 0.72;
+}

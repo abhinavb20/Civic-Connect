@@ -1,0 +1,136 @@
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 360px) minmax(0, 1fr);
+  gap: 22px;
+  align-items: start;
+}
+
+.layout > .formCard {
+  position: sticky;
+  top: calc(var(--topbar-h) + 18px);
+  overflow: hidden;
+}
+
+.headSub {
+  margin-top: 2px;
+  font-size: 12.5px;
+  color: var(--text-3);
+}
+
+.headIcon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: var(--violet-50);
+  border: 1px solid var(--violet-100);
+  color: var(--violet-600);
+}
+
+.headIcon svg { width: 17px; height: 17px; }
+
+.formCard :global(.cc-card-body) {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 20px;
+}
+
+.pair {
+  display: grid;
+  grid-template-columns: minmax(0, 0.7fr) minmax(0, 1fr);
+  gap: 12px;
+}
+
+.formNote {
+  padding: 13px 18px;
+  border-top: 1px solid var(--border);
+  background: var(--surface-2);
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--text-3);
+}
+
+.spinner {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  border-top-color: #fff;
+  animation: ccSpin 0.7s linear infinite;
+}
+
+.tableCard { overflow: hidden; }
+
+.tableHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 18px 22px;
+  border-bottom: 1px solid var(--border);
+}
+
+.tableHead h3 { font-size: 0.98rem; letter-spacing: -0.016em; }
+
+.tools {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+
+.tools :global(.cc-search) { min-width: 180px; }
+
+.filterSelect {
+  width: auto;
+  min-width: 155px;
+  height: 40px;
+  min-height: 40px;
+  font-size: 12.5px;
+}
+
+.tableScroll { width: 100%; overflow-x: auto; }
+
+:global(.cc-table).table { min-width: 780px; }
+.table thead th:first-child,
+.table tbody td:first-child { padding-left: 22px; }
+.table tbody td:last-child { padding-right: 22px; }
+
+.wardNo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 42px;
+  height: 28px;
+  padding: 0 9px;
+  border-radius: 7px;
+  background: var(--violet-50);
+  border: 1px solid var(--violet-100);
+  color: var(--violet-600);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+@media (max-width: 1080px) {
+  .layout { grid-template-columns: minmax(0, 1fr); }
+  .layout > .formCard { position: static; top: auto; }
+}
+
+@media (max-width: 640px) {
+  .tableHead { padding: 16px 18px; }
+  .tools { width: 100%; }
+  .tools :global(.cc-search) { flex: 1 1 100%; max-width: none; }
+  .filterSelect { flex: 1; width: 100%; }
+  .table thead th:first-child,
+  .table tbody td:first-child { padding-left: 18px; }
+  .table tbody td:last-child { padding-right: 18px; }
+}
+
+@media (max-width: 420px) {
+  .pair { grid-template-columns: minmax(0, 1fr); }
+}

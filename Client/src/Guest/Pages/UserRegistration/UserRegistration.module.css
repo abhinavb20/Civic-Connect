@@ -1,0 +1,152 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.sectionLabel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 6px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  font-size: 12.5px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.sectionLabel::before {
+  content: "";
+  width: 14px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--brand-500);
+}
+
+.sectionHint {
+  margin-top: -12px;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: var(--text-3);
+}
+
+.optional {
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-3);
+}
+
+.photoRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.photoPreview {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--surface-3);
+  border: 1px solid var(--border-strong);
+  box-shadow: 0 0 0 4px var(--surface-2);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  color: var(--text-3);
+  flex-shrink: 0;
+}
+
+.photoPreview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photoPreview svg {
+  width: 22px;
+  height: 22px;
+}
+
+.photoActions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-start;
+}
+
+.form :global(.cc-btn--block) {
+  margin-top: 2px;
+  height: 46px;
+}
+
+.foot {
+  margin-top: 4px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  font-size: 12.5px;
+  color: var(--text-2);
+  text-align: center;
+}
+
+.footNote {
+  font-size: 11px;
+  color: var(--text-3);
+  text-align: center;
+  line-height: 1.55;
+  max-width: 40ch;
+  margin: 0 auto;
+}
+
+.success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  padding: 18px 0 8px;
+  margin-top: 20px;
+}
+
+.successIcon {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: var(--green-50);
+  border: 1px solid var(--green-100);
+  color: var(--green-600);
+  font-size: 26px;
+  box-shadow: 0 0 0 6px var(--surface-2);
+}
+
+.successIcon svg { width: 26px; height: 26px; }
+
+.success h3 {
+  font-size: 1.2rem;
+  letter-spacing: -0.026em;
+}
+
+.success p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text-2);
+  max-width: 36ch;
+  margin-bottom: 8px;
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

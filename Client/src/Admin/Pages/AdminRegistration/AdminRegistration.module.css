@@ -1,0 +1,155 @@
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(300px, 0.75fr);
+  gap: 22px;
+  align-items: start;
+}
+
+.formCard {
+  overflow: hidden;
+}
+
+.headSub {
+  margin-top: 2px;
+  font-size: 12.5px;
+  color: var(--text-3);
+}
+
+.headIcon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: var(--violet-50);
+  border: 1px solid var(--violet-100);
+  color: var(--violet-600);
+}
+
+.headIcon svg {
+  width: 17px;
+  height: 17px;
+}
+
+.fields {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.actions :global(.cc-btn) {
+  flex: 0 1 auto;
+}
+
+.aside {
+  position: sticky;
+  top: calc(var(--topbar-h) + 18px);
+  background:
+    radial-gradient(120% 100% at 0% 0%, var(--violet-50), transparent 58%),
+    var(--surface);
+}
+
+.asideIcon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--violet-50);
+  border: 1px solid var(--violet-100);
+  color: var(--violet-600);
+}
+
+.asideIcon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.aside h3 {
+  margin-top: 15px;
+  font-size: 16px;
+  letter-spacing: -0.024em;
+}
+
+.asideLead {
+  margin-top: 7px;
+  font-size: 12.5px;
+  line-height: 1.65;
+  color: var(--text-2);
+}
+
+.capabilities {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+}
+
+.capabilities li {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--text-2);
+}
+
+.check {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  margin-top: 1px;
+  border-radius: 50%;
+  background: var(--brand-50);
+  border: 1px solid var(--brand-100);
+  color: var(--brand-600);
+}
+
+.check svg {
+  width: 10px;
+  height: 10px;
+}
+
+.asideNote {
+  margin-top: 18px;
+  padding: 12px 13px;
+  border-radius: var(--radius-sm);
+  background: var(--amber-50);
+  border: 1px solid var(--amber-100);
+  color: var(--amber-700);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+@media (max-width: 1000px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .aside {
+    position: static;
+  }
+}
+
+@media (max-width: 560px) {
+  .actions {
+    flex-direction: column-reverse;
+  }
+
+  .actions :global(.cc-btn) {
+    width: 100%;
+  }
+}

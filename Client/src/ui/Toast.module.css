@@ -1,0 +1,111 @@
+.viewport {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  z-index: 1500;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  width: min(376px, calc(100vw - 36px));
+  pointer-events: none;
+}
+
+.toast {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  padding: 13px 13px 14px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+  pointer-events: auto;
+  animation: toastIn 0.32s var(--ease-spring) both;
+}
+
+.toast.success { border-left: 3px solid var(--green-500); }
+.toast.error { border-left: 3px solid var(--rose-500); }
+.toast.info { border-left: 3px solid var(--brand-500); }
+
+.icon {
+  display: grid;
+  place-items: center;
+  width: 27px;
+  height: 27px;
+  border-radius: 7px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.icon svg { width: 15px; height: 15px; }
+
+.success .icon { background: var(--green-50); color: var(--green-600); }
+.error .icon { background: var(--rose-50); color: var(--rose-600); }
+.info .icon { background: var(--brand-50); color: var(--brand-600); }
+
+.content { flex: 1; min-width: 0; padding-right: 2px; }
+
+.title {
+  font-size: 13px;
+  font-weight: 650;
+  letter-spacing: -0.005em;
+  color: var(--text);
+  line-height: 1.35;
+}
+
+.desc {
+  margin-top: 3px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--text-2);
+}
+
+.close {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  color: var(--text-3);
+  flex-shrink: 0;
+  transition: background-color 0.15s var(--ease), color 0.15s var(--ease);
+}
+
+.close:hover { background: var(--surface-3); color: var(--text); }
+.close svg { width: 14px; height: 14px; }
+
+.timer {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 2px;
+  width: 100%;
+  transform-origin: left;
+  animation: toastTimer 4.2s linear forwards;
+}
+
+.success .timer { background: var(--green-500); }
+.error .timer { background: var(--rose-500); }
+.info .timer { background: var(--brand-500); }
+
+@keyframes toastIn {
+  from { opacity: 0; transform: translateX(18px) scale(0.98); }
+  to { opacity: 1; transform: translateX(0) scale(1); }
+}
+
+@keyframes toastTimer {
+  from { transform: scaleX(1); }
+  to { transform: scaleX(0); }
+}
+
+@media (max-width: 480px) {
+  .viewport {
+    left: 12px;
+    right: 12px;
+    top: 12px;
+    width: auto;
+    max-width: none;
+  }
+}

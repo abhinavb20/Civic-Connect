@@ -1,0 +1,142 @@
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 350px) minmax(0, 1fr);
+  gap: 22px;
+  align-items: start;
+}
+
+.layout > .formCard {
+  position: sticky;
+  top: calc(var(--topbar-h) + 18px);
+  overflow: hidden;
+}
+
+.headSub {
+  margin-top: 2px;
+  font-size: 12.5px;
+  color: var(--text-3);
+}
+
+.formCard :global(.cc-card-body) {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-top: 20px;
+}
+
+.formActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.formActions :global(.cc-btn) { flex: 1; }
+
+.spinner {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  border-top-color: #fff;
+  animation: ccSpin 0.7s linear infinite;
+}
+
+.tableCard { overflow: hidden; }
+
+.tableHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 18px 22px;
+  border-bottom: 1px solid var(--border);
+}
+
+.tableHead h3 { font-size: 0.98rem; letter-spacing: -0.016em; }
+
+.tools {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+
+.tools :global(.cc-search) { min-width: 190px; }
+
+.filterSelect {
+  width: auto;
+  min-width: 160px;
+  height: 40px;
+  min-height: 40px;
+  font-size: 12.5px;
+}
+
+.tableScroll { width: 100%; overflow-x: auto; }
+
+:global(.cc-table).table { min-width: 700px; }
+.table thead th:first-child,
+.table tbody td:first-child { padding-left: 22px; }
+.table tbody td:last-child { padding-right: 22px; }
+
+.index {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 30px;
+  height: 26px;
+  padding: 0 8px;
+  border-radius: 6px;
+  background: var(--surface-3);
+  border: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--text-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.nameCell {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.nameIcon {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border-radius: 9px;
+  background: var(--brand-50);
+  border: 1px solid var(--brand-100);
+  color: var(--brand-600);
+}
+
+.nameIcon svg { width: 15px; height: 15px; }
+
+.nameCell strong {
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--text);
+}
+
+.activeRow { background: var(--brand-50); }
+.activeRow:hover { background: var(--brand-50) !important; }
+
+@media (max-width: 1080px) {
+  .layout { grid-template-columns: minmax(0, 1fr); }
+  .layout > .formCard { position: static; top: auto; }
+}
+
+@media (max-width: 640px) {
+  .tableHead { padding: 16px 18px; }
+  .tools { width: 100%; }
+  .tools :global(.cc-search) { flex: 1 1 100%; max-width: none; }
+  .filterSelect { flex: 1; width: 100%; }
+  .table thead th:first-child,
+  .table tbody td:first-child { padding-left: 18px; }
+  .table tbody td:last-child { padding-right: 18px; }
+}
